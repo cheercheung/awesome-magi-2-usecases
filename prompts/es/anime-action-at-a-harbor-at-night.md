@@ -1,0 +1,10 @@
+<a id="case-27"></a>
+
+# Acción de anime en un puerto nocturno
+
+[Ver el vídeo completo](https://x.com/akakuma0219/status/2125390876759515433/video/1) · [Fuente original](https://x.com/akakuma0219/status/2125390876759515433) · [Volver a la galería](../../README_es.md#case-27)
+
+- **Categoría:** Historias y personajes
+- **Cuenta que publicó:** [@akakuma0219](https://x.com/akakuma0219)
+
+<a href="https://x.com/akakuma0219/status/2125390876759515433/video/1"><img src="https://pbs.twimg.com/amplify_video_thumb/2125390799219384320/img/1CuJt2dRo2Hy04O1.jpg" alt="Acción de anime en un puerto nocturno"></a>
