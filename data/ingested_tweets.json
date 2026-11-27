@@ -580,5 +580,105 @@
     "details": [
       "prompts/stained-glass-lighting-on-magi-2-and-wan-3-0.md"
     ]
+  },
+  {
+    "tweet_id": "2125853960187888050",
+    "url": "https://x.com/ChillaiKalan__/status/2125853960187888050",
+    "case_anchors": [
+      "#case-64"
+    ],
+    "details": [
+      "prompts/fine-dining-food-commercial.md"
+    ]
+  },
+  {
+    "tweet_id": "2125939559322247263",
+    "url": "https://x.com/doctorwasif/status/2125939559322247263",
+    "case_anchors": [
+      "#case-65"
+    ],
+    "details": [
+      "prompts/handheld-beauty-unboxing.md"
+    ]
+  },
+  {
+    "tweet_id": "2125795794926317701",
+    "url": "https://x.com/Sheldon056/status/2125795794926317701",
+    "case_anchors": [
+      "#case-66"
+    ],
+    "details": [
+      "prompts/small-story-about-sharing.md"
+    ]
+  },
+  {
+    "tweet_id": "2125869111775461507",
+    "url": "https://x.com/john_my07/status/2125869111775461507",
+    "case_anchors": [
+      "#case-67"
+    ],
+    "details": [
+      "prompts/twelve-shot-morning-montage.md"
+    ]
+  },
+  {
+    "tweet_id": "2125966161892479140",
+    "url": "https://x.com/ChillaiKalan__/status/2125966161892479140",
+    "case_anchors": [
+      "#case-68"
+    ],
+    "details": [
+      "prompts/blender-previs-to-photoreal-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2125807969493479562",
+    "url": "https://x.com/CHAO2U_AI/status/2125807969493479562",
+    "case_anchors": [
+      "#case-69"
+    ],
+    "details": [
+      "prompts/two-frames-zip-up-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2125831199247741365",
+    "url": "https://x.com/ZaraIrahh/status/2125831199247741365",
+    "case_anchors": [
+      "#case-70"
+    ],
+    "details": [
+      "prompts/motorcycle-3d-motion-reference.md"
+    ]
+  },
+  {
+    "tweet_id": "2125960322506973414",
+    "url": "https://x.com/craftcapitallab/status/2125960322506973414",
+    "case_anchors": [
+      "#case-71"
+    ],
+    "details": [
+      "prompts/video-to-video-style-reference-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2125911190325064002",
+    "url": "https://x.com/PUNPUNinuhime/status/2125911190325064002",
+    "case_anchors": [
+      "#case-72"
+    ],
+    "details": [
+      "prompts/underwater-ink-forms-whale.md"
+    ]
+  },
+  {
+    "tweet_id": "2125866071609795068",
+    "url": "https://x.com/mirali6is/status/2125866071609795068",
+    "case_anchors": [
+      "#case-73"
+    ],
+    "details": [
+      "prompts/paired-character-consistency-test.md"
+    ]
   }
 ]

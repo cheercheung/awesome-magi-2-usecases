@@ -1,5 +1,10 @@
 # Update log
 
+## 2026-11-27
+
+- Added 10 video cases, including two original prompts and one paired model comparison.
+- Updated all 11 gallery editions and added 110 localized case pages.
+
 ## 2026-11-26
 
 - Published 63 video examples across seven categories, with three model comparisons and seven original prompts.

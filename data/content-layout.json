@@ -703,6 +703,116 @@
       "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2125440986646278145/pu/img/XurYfA6zDMcI3zDA.jpg",
       "video": "https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E4%B8%BA%E4%BA%86%E6%9B%B4%E5%8A%A0%E7%9B%B4%E8%A7%82%EF%BC%8C%E6%88%91%E8%B7%9FSeedance%202.5%E6%94%BE%E5%9C%A8%E4%B8%80%E8%B5%B7%E7%BB%99%E5%A4%A7%E5%AE%B6%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E5%AF%B9%E6%AF%94",
       "prompt_sha256": "0685bcbfbd15b0d824c9f001b81e84e262c361b72e3d8a64ce23a9fb057e903a"
+    },
+    {
+      "number": 64,
+      "category": "ads-and-commerce",
+      "slug": "fine-dining-food-commercial",
+      "source": "https://x.com/ChillaiKalan__/status/2125853960187888050",
+      "author": "https://x.com/ChillaiKalan__",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125853906081357824/img/WDBAmMbXXpAaVuqq.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125853906081357824/img/WDBAmMbXXpAaVuqq.jpg",
+      "video": "https://x.com/ChillaiKalan__/status/2125853960187888050/video/1",
+      "prompt_sha256": "49d540082999b8e6ddac3a3b192f6a315b6b6d484602f55d7e493f4fd373fa03"
+    },
+    {
+      "number": 65,
+      "category": "ads-and-commerce",
+      "slug": "handheld-beauty-unboxing",
+      "source": "https://x.com/doctorwasif/status/2125939559322247263",
+      "author": "https://x.com/doctorwasif",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125939512438087680/img/fjJzqT0jVc5muc5X.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125939512438087680/img/fjJzqT0jVc5muc5X.jpg",
+      "video": "https://x.com/doctorwasif/status/2125939559322247263/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 66,
+      "category": "stories-and-characters",
+      "slug": "small-story-about-sharing",
+      "source": "https://x.com/Sheldon056/status/2125795794926317701",
+      "author": "https://x.com/Sheldon056",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125795677292920832/img/-0V6zCn3r4fEeBAG.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125795677292920832/img/-0V6zCn3r4fEeBAG.jpg",
+      "video": "https://x.com/Sheldon056/status/2125795794926317701/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 67,
+      "category": "camera-and-editing",
+      "slug": "twelve-shot-morning-montage",
+      "source": "https://x.com/john_my07/status/2125869111775461507",
+      "author": "https://x.com/john_my07",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125868991386427392/img/QjWXhhNQNH1tDbC_.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125868991386427392/img/QjWXhhNQNH1tDbC_.jpg",
+      "video": "https://x.com/john_my07/status/2125869111775461507/video/1",
+      "prompt_sha256": "e67e0a6d7fba78c4f7d1cd737cb75aa8f2a57fa036d4f0e93756456446da1822"
+    },
+    {
+      "number": 68,
+      "category": "blender-previs",
+      "slug": "blender-previs-to-photoreal-video",
+      "source": "https://x.com/ChillaiKalan__/status/2125966161892479140",
+      "author": "https://x.com/ChillaiKalan__",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125965991490502656/img/QqmCsb5UAK_ENXEH.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125965991490502656/img/QqmCsb5UAK_ENXEH.jpg",
+      "video": "https://x.com/ChillaiKalan__/status/2125966161892479140/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 69,
+      "category": "reference-control",
+      "slug": "two-frames-zip-up-motion",
+      "source": "https://x.com/CHAO2U_AI/status/2125807969493479562",
+      "author": "https://x.com/CHAO2U_AI",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125807423520968704/img/q36OIT2JF6GVAKtK.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125807423520968704/img/q36OIT2JF6GVAKtK.jpg",
+      "video": "https://x.com/CHAO2U_AI/status/2125807969493479562/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 70,
+      "category": "reference-control",
+      "slug": "motorcycle-3d-motion-reference",
+      "source": "https://x.com/ZaraIrahh/status/2125831199247741365",
+      "author": "https://x.com/ZaraIrahh",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125830278278987776/img/K6JvT09DA9mQ94Mo.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125830278278987776/img/K6JvT09DA9mQ94Mo.jpg",
+      "video": "https://x.com/ZaraIrahh/status/2125831199247741365/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 71,
+      "category": "reference-control",
+      "slug": "video-to-video-style-reference-test",
+      "source": "https://x.com/craftcapitallab/status/2125960322506973414",
+      "author": "https://x.com/craftcapitallab",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125958692013232128/img/OcNlYEtHDt5j4GZh.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125958692013232128/img/OcNlYEtHDt5j4GZh.jpg",
+      "video": "https://x.com/craftcapitallab/status/2125960322506973414/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 72,
+      "category": "style-physics-and-audio",
+      "slug": "underwater-ink-forms-whale",
+      "source": "https://x.com/PUNPUNinuhime/status/2125911190325064002",
+      "author": "https://x.com/PUNPUNinuhime",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125911116354347008/img/H75P5WYSD90hSUEP.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125911116354347008/img/H75P5WYSD90hSUEP.jpg",
+      "video": "https://x.com/PUNPUNinuhime/status/2125911190325064002/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 73,
+      "category": "model-comparisons",
+      "slug": "paired-character-consistency-test",
+      "source": "https://x.com/mirali6is/status/2125866071609795068",
+      "author": "https://x.com/mirali6is",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2125865668100907008/img/juSjwDQSRUM3R0cG.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125865668100907008/img/juSjwDQSRUM3R0cG.jpg",
+      "video": "https://x.com/mirali6is/status/2125866071609795068/video/1",
+      "prompt_sha256": null
     }
   ]
 }
