@@ -813,6 +813,116 @@
       "poster": "https://pbs.twimg.com/amplify_video_thumb/2125865668100907008/img/juSjwDQSRUM3R0cG.jpg",
       "video": "https://x.com/mirali6is/status/2125866071609795068/video/1",
       "prompt_sha256": null
+    },
+    {
+      "number": 74,
+      "category": "stories-and-characters",
+      "slug": "dog-grandmother-grim-reaper",
+      "source": "https://x.com/checheluna3/status/2126165467450753241",
+      "author": "https://x.com/checheluna3",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126165438530977792/img/0G6IV5C1A_eOuWDm.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126165438530977792/img/0G6IV5C1A_eOuWDm.jpg",
+      "video": "https://x.com/checheluna3/status/2126165467450753241/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 75,
+      "category": "camera-and-editing",
+      "slug": "lisbon-tram-cat-vlog-fixed-angle",
+      "source": "https://x.com/doctorwasif/status/2126304231179309362",
+      "author": "https://x.com/doctorwasif",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126304158428876800/img/O4_QvbAICwIiobsd.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126304158428876800/img/O4_QvbAICwIiobsd.jpg",
+      "video": "https://x.com/doctorwasif/status/2126304231179309362/video/1",
+      "prompt_sha256": "049b2854de80431754a2860c2ee84261d8575523771becb5ee9a3fe08ce6d284"
+    },
+    {
+      "number": 76,
+      "category": "style-physics-and-audio",
+      "slug": "everyday-light-lyric-driven-music-video",
+      "source": "https://x.com/PUNPUNinuhime/status/2126282406110056837",
+      "author": "https://x.com/PUNPUNinuhime",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126282260827820032/img/NYmAZb7Nf90Jlq4T.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126282260827820032/img/NYmAZb7Nf90Jlq4T.jpg",
+      "video": "https://x.com/PUNPUNinuhime/status/2126282406110056837/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 77,
+      "category": "style-physics-and-audio",
+      "slug": "weather-lighting-and-replacement-showcase",
+      "source": "https://x.com/YouArtStudio/status/2126333267938799904",
+      "author": "https://x.com/YouArtStudio",
+      "preview": "https://pbs.twimg.com/ext_tw_video_thumb/2126333246484922369/pu/img/vbZMgrWn6ucVZx5m.jpg",
+      "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2126333246484922369/pu/img/vbZMgrWn6ucVZx5m.jpg",
+      "video": "https://x.com/YouArtStudio/status/2126333267938799904/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 78,
+      "category": "reference-control",
+      "slug": "character-and-background-continuity-test",
+      "source": "https://x.com/CuiMao/status/2126240580846109138",
+      "author": "https://x.com/CuiMao",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126240385983000576/img/H-JOT8v7TF5ZwehQ.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126240385983000576/img/H-JOT8v7TF5ZwehQ.jpg",
+      "video": "https://x.com/CuiMao/status/2126240580846109138/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 79,
+      "category": "style-physics-and-audio",
+      "slug": "singing-voice-demo",
+      "source": "https://x.com/k_kaori_dododo/status/2126237887540982018",
+      "author": "https://x.com/k_kaori_dododo",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126237757907595264/img/U48_azMT7A6FwtFm.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126237757907595264/img/U48_azMT7A6FwtFm.jpg",
+      "video": "https://x.com/k_kaori_dododo/status/2126237887540982018/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 80,
+      "category": "model-comparisons",
+      "slug": "same-reference-three-scene-comparison",
+      "source": "https://x.com/SOUTSULab/status/2126226524164575694",
+      "author": "https://x.com/SOUTSULab",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126224509938302978/img/OOzgBhapRvitrHgl.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126224509938302978/img/OOzgBhapRvitrHgl.jpg",
+      "video": "https://x.com/SOUTSULab/status/2126226524164575694/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 81,
+      "category": "model-comparisons",
+      "slug": "wan-3-magi-2-anime-lighting-comparison",
+      "source": "https://x.com/Project_RionaAI/status/2126275182235169259",
+      "author": "https://x.com/Project_RionaAI",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126274857084260352/img/Gqg37FAM8HffgpqW.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126274857084260352/img/Gqg37FAM8HffgpqW.jpg",
+      "video": "https://x.com/Project_RionaAI/status/2126275182235169259/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 82,
+      "category": "model-comparisons",
+      "slug": "pumpkin-pie-whipped-cream-continuity",
+      "source": "https://x.com/omidaziz/status/2126360402309328977",
+      "author": "https://x.com/omidaziz",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126113785564000256/img/oxIUKCPcgd3DrgA5.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126113785564000256/img/oxIUKCPcgd3DrgA5.jpg",
+      "video": "https://x.com/omidaziz/status/2126360402309328977/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 83,
+      "category": "model-comparisons",
+      "slug": "bowling-ball-deep-space-same-prompt",
+      "source": "https://x.com/YouArtStudio/status/2126362797646757983",
+      "author": "https://x.com/YouArtStudio",
+      "preview": "https://pbs.twimg.com/ext_tw_video_thumb/2126362773252677632/pu/img/i0dnovE1Xj4KBvBB.jpg",
+      "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2126362773252677632/pu/img/i0dnovE1Xj4KBvBB.jpg",
+      "video": "https://x.com/YouArtStudio/status/2126362797646757983/video/1",
+      "prompt_sha256": null
     }
   ]
 }

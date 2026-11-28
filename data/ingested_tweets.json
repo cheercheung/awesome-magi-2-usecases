@@ -680,5 +680,105 @@
     "details": [
       "prompts/paired-character-consistency-test.md"
     ]
+  },
+  {
+    "tweet_id": "2126165467450753241",
+    "url": "https://x.com/checheluna3/status/2126165467450753241",
+    "case_anchors": [
+      "#case-74"
+    ],
+    "details": [
+      "prompts/dog-grandmother-grim-reaper.md"
+    ]
+  },
+  {
+    "tweet_id": "2126304231179309362",
+    "url": "https://x.com/doctorwasif/status/2126304231179309362",
+    "case_anchors": [
+      "#case-75"
+    ],
+    "details": [
+      "prompts/lisbon-tram-cat-vlog-fixed-angle.md"
+    ]
+  },
+  {
+    "tweet_id": "2126282406110056837",
+    "url": "https://x.com/PUNPUNinuhime/status/2126282406110056837",
+    "case_anchors": [
+      "#case-76"
+    ],
+    "details": [
+      "prompts/everyday-light-lyric-driven-music-video.md"
+    ]
+  },
+  {
+    "tweet_id": "2126333267938799904",
+    "url": "https://x.com/YouArtStudio/status/2126333267938799904",
+    "case_anchors": [
+      "#case-77"
+    ],
+    "details": [
+      "prompts/weather-lighting-and-replacement-showcase.md"
+    ]
+  },
+  {
+    "tweet_id": "2126240580846109138",
+    "url": "https://x.com/CuiMao/status/2126240580846109138",
+    "case_anchors": [
+      "#case-78"
+    ],
+    "details": [
+      "prompts/character-and-background-continuity-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2126237887540982018",
+    "url": "https://x.com/k_kaori_dododo/status/2126237887540982018",
+    "case_anchors": [
+      "#case-79"
+    ],
+    "details": [
+      "prompts/singing-voice-demo.md"
+    ]
+  },
+  {
+    "tweet_id": "2126226524164575694",
+    "url": "https://x.com/SOUTSULab/status/2126226524164575694",
+    "case_anchors": [
+      "#case-80"
+    ],
+    "details": [
+      "prompts/same-reference-three-scene-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2126275182235169259",
+    "url": "https://x.com/Project_RionaAI/status/2126275182235169259",
+    "case_anchors": [
+      "#case-81"
+    ],
+    "details": [
+      "prompts/wan-3-magi-2-anime-lighting-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2126360402309328977",
+    "url": "https://x.com/omidaziz/status/2126360402309328977",
+    "case_anchors": [
+      "#case-82"
+    ],
+    "details": [
+      "prompts/pumpkin-pie-whipped-cream-continuity.md"
+    ]
+  },
+  {
+    "tweet_id": "2126362797646757983",
+    "url": "https://x.com/YouArtStudio/status/2126362797646757983",
+    "case_anchors": [
+      "#case-83"
+    ],
+    "details": [
+      "prompts/bowling-ball-deep-space-same-prompt.md"
+    ]
   }
 ]
