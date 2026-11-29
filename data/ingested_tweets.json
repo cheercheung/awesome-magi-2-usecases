@@ -780,5 +780,105 @@
     "details": [
       "prompts/bowling-ball-deep-space-same-prompt.md"
     ]
+  },
+  {
+    "tweet_id": "2126586143588466746",
+    "url": "https://x.com/anjmaxx/status/2126586143588466746",
+    "case_anchors": [
+      "#case-84"
+    ],
+    "details": [
+      "prompts/product-video-from-one-photo.md"
+    ]
+  },
+  {
+    "tweet_id": "2126626289339773333",
+    "url": "https://x.com/AwajiAqua/status/2126626289339773333",
+    "case_anchors": [
+      "#case-85"
+    ],
+    "details": [
+      "prompts/testing-tenth-second-prompt-timing.md"
+    ]
+  },
+  {
+    "tweet_id": "2126506725595582677",
+    "url": "https://x.com/TopviewAIhq/status/2126506725595582677",
+    "case_anchors": [
+      "#case-86"
+    ],
+    "details": [
+      "prompts/gray-blender-previs-stacked-finish.md"
+    ]
+  },
+  {
+    "tweet_id": "2126530927916720365",
+    "url": "https://x.com/sexinfochina/status/2126530927916720365",
+    "case_anchors": [
+      "#case-87"
+    ],
+    "details": [
+      "prompts/jiangnan-fan-dance-from-3d-mannequin.md"
+    ]
+  },
+  {
+    "tweet_id": "2126622704081977836",
+    "url": "https://x.com/ozansihay/status/2126622704081977836",
+    "case_anchors": [
+      "#case-88"
+    ],
+    "details": [
+      "prompts/creator-video-reference-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2126705422396768331",
+    "url": "https://x.com/poruru_ai/status/2126705422396768331",
+    "case_anchors": [
+      "#case-89"
+    ],
+    "details": [
+      "prompts/five-second-character-reference-audio-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2126722578249347073",
+    "url": "https://x.com/HBCoop_/status/2126722578249347073",
+    "case_anchors": [
+      "#case-90"
+    ],
+    "details": [
+      "prompts/six-shot-dialogue-with-voice-references.md"
+    ]
+  },
+  {
+    "tweet_id": "2126512152412668197",
+    "url": "https://x.com/02Mituki12/status/2126512152412668197",
+    "case_anchors": [
+      "#case-91"
+    ],
+    "details": [
+      "prompts/figure-skating-expression-and-motion.md"
+    ]
+  },
+  {
+    "tweet_id": "2126525740816765041",
+    "url": "https://x.com/TopviewAIhq/status/2126525740816765041",
+    "case_anchors": [
+      "#case-92"
+    ],
+    "details": [
+      "prompts/distance-map-visual-chase-demo.md"
+    ]
+  },
+  {
+    "tweet_id": "2126543884130148365",
+    "url": "https://x.com/saniaspeaks_/status/2126543884130148365",
+    "case_anchors": [
+      "#case-93"
+    ],
+    "details": [
+      "prompts/hand-painted-ocean-adventure-same-prompt.md"
+    ]
   }
 ]
