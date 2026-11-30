@@ -880,5 +880,105 @@
     "details": [
       "prompts/hand-painted-ocean-adventure-same-prompt.md"
     ]
+  },
+  {
+    "tweet_id": "2127037132233441345",
+    "url": "https://x.com/AstroAatif/status/2127037132233441345",
+    "case_anchors": [
+      "#case-94"
+    ],
+    "details": [
+      "prompts/nunday-brew-on-planet-mars.md"
+    ]
+  },
+  {
+    "tweet_id": "2127157222350479774",
+    "url": "https://x.com/xIrissy/status/2127157222350479774",
+    "case_anchors": [
+      "#case-95"
+    ],
+    "details": [
+      "prompts/five-world-fantasy-montage.md"
+    ]
+  },
+  {
+    "tweet_id": "2126931669081112858",
+    "url": "https://x.com/meng_dagg695/status/2126931669081112858",
+    "case_anchors": [
+      "#case-96"
+    ],
+    "details": [
+      "prompts/london-umbrella-comedy-shots.md"
+    ]
+  },
+  {
+    "tweet_id": "2126907369246642185",
+    "url": "https://x.com/MiraMusic_AI/status/2126907369246642185",
+    "case_anchors": [
+      "#case-97"
+    ],
+    "details": [
+      "prompts/anime-opening-from-threejs-and-blender-previs.md"
+    ]
+  },
+  {
+    "tweet_id": "2126860673561018614",
+    "url": "https://x.com/PUNPUNinuhime/status/2126860673561018614",
+    "case_anchors": [
+      "#case-98"
+    ],
+    "details": [
+      "prompts/folded-kingdom-first-last-frame-workflow.md"
+    ]
+  },
+  {
+    "tweet_id": "2126996337157919064",
+    "url": "https://x.com/8co28/status/2126996337157919064",
+    "case_anchors": [
+      "#case-99"
+    ],
+    "details": [
+      "prompts/thirty-second-two-image-reference-test.md"
+    ]
+  },
+  {
+    "tweet_id": "2126993752158081154",
+    "url": "https://x.com/Miatech0/status/2126993752158081154",
+    "case_anchors": [
+      "#case-100"
+    ],
+    "details": [
+      "prompts/one-face-two-emotions.md"
+    ]
+  },
+  {
+    "tweet_id": "2126983653582320111",
+    "url": "https://x.com/Vanina____/status/2126983653582320111",
+    "case_anchors": [
+      "#case-101"
+    ],
+    "details": [
+      "prompts/electric-arena-dance-to-imported-music.md"
+    ]
+  },
+  {
+    "tweet_id": "2127038018364018763",
+    "url": "https://x.com/nicravesh/status/2127038018364018763",
+    "case_anchors": [
+      "#case-102"
+    ],
+    "details": [
+      "prompts/same-prompt-sand-to-gold-comparison.md"
+    ]
+  },
+  {
+    "tweet_id": "2127156479337869616",
+    "url": "https://x.com/AIllusionC/status/2127156479337869616",
+    "case_anchors": [
+      "#case-103"
+    ],
+    "details": [
+      "prompts/hybrid-animation-magical-lighting-comparison.md"
+    ]
   }
 ]

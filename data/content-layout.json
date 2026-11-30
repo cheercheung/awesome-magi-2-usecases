@@ -1033,6 +1033,116 @@
       "poster": "https://pbs.twimg.com/amplify_video_thumb/2126542582041718784/img/_JblzMet9skyQNXW.jpg",
       "video": "https://x.com/saniaspeaks_/status/2126543884130148365/video/1",
       "prompt_sha256": "4b8d4491b0e05f56b54e82240e7f31a8e20181beecf8bfdd82ae8d44dca19024"
+    },
+    {
+      "number": 94,
+      "category": "stories-and-characters",
+      "slug": "nunday-brew-on-planet-mars",
+      "source": "https://x.com/AstroAatif/status/2127037132233441345",
+      "author": "https://x.com/AstroAatif",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2127036856336621568/img/WcF3yicBRpBg--MY.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127036856336621568/img/WcF3yicBRpBg--MY.jpg",
+      "video": "https://x.com/AstroAatif/status/2127037132233441345/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 95,
+      "category": "stories-and-characters",
+      "slug": "five-world-fantasy-montage",
+      "source": "https://x.com/xIrissy/status/2127157222350479774",
+      "author": "https://x.com/xIrissy",
+      "preview": "https://pbs.twimg.com/media/HYUuASdbUAAyNh9.jpg",
+      "poster": "https://pbs.twimg.com/media/HYUuASdbUAAyNh9.jpg",
+      "video": "https://x.com/xIrissy/status/2127157222350479774/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 96,
+      "category": "camera-and-editing",
+      "slug": "london-umbrella-comedy-shots",
+      "source": "https://x.com/meng_dagg695/status/2126931669081112858",
+      "author": "https://x.com/meng_dagg695",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126928274333028352/img/DRl4SemCmDdxZHVf.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126928274333028352/img/DRl4SemCmDdxZHVf.jpg",
+      "video": "https://x.com/meng_dagg695/status/2126931669081112858/video/1",
+      "prompt_sha256": "aba71b807024148ab88a4d414af1b62792a4b3665fcedfdf709ea61c7df2617e"
+    },
+    {
+      "number": 97,
+      "category": "blender-previs",
+      "slug": "anime-opening-from-threejs-and-blender-previs",
+      "source": "https://x.com/MiraMusic_AI/status/2126907369246642185",
+      "author": "https://x.com/MiraMusic_AI",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126906942442676224/img/DKLlvefApxdPGZbX.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126906942442676224/img/DKLlvefApxdPGZbX.jpg",
+      "video": "https://x.com/MiraMusic_AI/status/2126907369246642185/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 98,
+      "category": "reference-control",
+      "slug": "folded-kingdom-first-last-frame-workflow",
+      "source": "https://x.com/PUNPUNinuhime/status/2126860673561018614",
+      "author": "https://x.com/PUNPUNinuhime",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126860582376935424/img/uOa7fqO0lQ4Z90qd.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126860582376935424/img/uOa7fqO0lQ4Z90qd.jpg",
+      "video": "https://x.com/PUNPUNinuhime/status/2126860673561018614/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 99,
+      "category": "reference-control",
+      "slug": "thirty-second-two-image-reference-test",
+      "source": "https://x.com/8co28/status/2126996337157919064",
+      "author": "https://x.com/8co28",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126996037504262144/img/btXkO33OZrSyu8wC.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126996037504262144/img/btXkO33OZrSyu8wC.jpg",
+      "video": "https://x.com/8co28/status/2126996337157919064/video/2",
+      "prompt_sha256": null
+    },
+    {
+      "number": 100,
+      "category": "style-physics-and-audio",
+      "slug": "one-face-two-emotions",
+      "source": "https://x.com/Miatech0/status/2126993752158081154",
+      "author": "https://x.com/Miatech0",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126993718377123840/img/t614pc6uwYlJxDqh.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126993718377123840/img/t614pc6uwYlJxDqh.jpg",
+      "video": "https://x.com/Miatech0/status/2126993752158081154/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 101,
+      "category": "style-physics-and-audio",
+      "slug": "electric-arena-dance-to-imported-music",
+      "source": "https://x.com/Vanina____/status/2126983653582320111",
+      "author": "https://x.com/Vanina____",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2126983068246274049/img/isijIAtguBqNXv7m.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126983068246274049/img/isijIAtguBqNXv7m.jpg",
+      "video": "https://x.com/Vanina____/status/2126983653582320111/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 102,
+      "category": "model-comparisons",
+      "slug": "same-prompt-sand-to-gold-comparison",
+      "source": "https://x.com/nicravesh/status/2127038018364018763",
+      "author": "https://x.com/nicravesh",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2127037649651183616/img/Svu-_efRn3yEAphP.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127037649651183616/img/Svu-_efRn3yEAphP.jpg",
+      "video": "https://x.com/nicravesh/status/2127038018364018763/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 103,
+      "category": "model-comparisons",
+      "slug": "hybrid-animation-magical-lighting-comparison",
+      "source": "https://x.com/AIllusionC/status/2127156479337869616",
+      "author": "https://x.com/AIllusionC",
+      "preview": "https://pbs.twimg.com/amplify_video_thumb/2127155826876092416/img/7mxwopL0M-iNrJin.jpg",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127155826876092416/img/7mxwopL0M-iNrJin.jpg",
+      "video": "https://x.com/AIllusionC/status/2127156479337869616/video/1",
+      "prompt_sha256": null
     }
   ]
 }
